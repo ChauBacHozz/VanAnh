@@ -9,8 +9,9 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
 
 # Cấu hình URL gốc
-BASE_URL_TEMPLATE = "https://imda.moh.gov.vn/van-ban-thu-hoi?p_p_id=vanbanthuhoi_WAR_trangthietbiyteportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_keyword=&_vanbanthuhoi_WAR_trangthietbiyteportlet_showHide=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiTu=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoTu=01%2F01%2F2025&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_tenDoanhNghiep=&_vanbanthuhoi_WAR_trangthietbiyteportlet_coQuanQuanLyId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_tthcId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_delta=10&_vanbanthuhoi_WAR_trangthietbiyteportlet_keywords=&_vanbanthuhoi_WAR_trangthietbiyteportlet_advancedSearch=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_andOperator=true&_vanbanthuhoi_WAR_trangthietbiyteportlet_resetCur=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_cur={}"
-
+# BASE_URL_TEMPLATE = "https://imda.moh.gov.vn/van-ban-thu-hoi?p_p_id=vanbanthuhoi_WAR_trangthietbiyteportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_keyword=&_vanbanthuhoi_WAR_trangthietbiyteportlet_showHide=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiTu=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoTu=01%2F01%2F2025&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_tenDoanhNghiep=&_vanbanthuhoi_WAR_trangthietbiyteportlet_coQuanQuanLyId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_tthcId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_delta=10&_vanbanthuhoi_WAR_trangthietbiyteportlet_keywords=&_vanbanthuhoi_WAR_trangthietbiyteportlet_advancedSearch=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_andOperator=true&_vanbanthuhoi_WAR_trangthietbiyteportlet_resetCur=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_cur={}"
+# BASE_URL_TEMPLATE = "https://imda.moh.gov.vn/van-ban-thu-hoi?p_p_id=vanbanthuhoi_WAR_trangthietbiyteportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_keyword=&_vanbanthuhoi_WAR_trangthietbiyteportlet_showHide=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiTu=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoTu=01%2F01%2F2024&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_tenDoanhNghiep=&_vanbanthuhoi_WAR_trangthietbiyteportlet_coQuanQuanLyId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_tthcId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_delta=10&_vanbanthuhoi_WAR_trangthietbiyteportlet_keywords=&_vanbanthuhoi_WAR_trangthietbiyteportlet_advancedSearch=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_andOperator=true&_vanbanthuhoi_WAR_trangthietbiyteportlet_resetCur=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_cur={}"
+BASE_URL_TEMPLATE = "https://imda.moh.gov.vn/van-ban-thu-hoi?p_p_id=vanbanthuhoi_WAR_trangthietbiyteportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_keyword=&_vanbanthuhoi_WAR_trangthietbiyteportlet_showHide=1&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiTu=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayGuiDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoTu=01%2F01%2F2024&_vanbanthuhoi_WAR_trangthietbiyteportlet_ngayCongBoDen=&_vanbanthuhoi_WAR_trangthietbiyteportlet_tenDoanhNghiep=&_vanbanthuhoi_WAR_trangthietbiyteportlet_coQuanQuanLyId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_tthcId=0&_vanbanthuhoi_WAR_trangthietbiyteportlet_delta=75&_vanbanthuhoi_WAR_trangthietbiyteportlet_keywords=&_vanbanthuhoi_WAR_trangthietbiyteportlet_advancedSearch=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_andOperator=true&_vanbanthuhoi_WAR_trangthietbiyteportlet_resetCur=false&_vanbanthuhoi_WAR_trangthietbiyteportlet_cur={}"
 def get_driver():
     """Khởi tạo driver với cấu hình tối ưu"""
     options = webdriver.ChromeOptions()
@@ -108,12 +109,12 @@ def main():
     
     # Thiết lập số trang
     START_PAGE = 1
-    END_PAGE = 897
+    END_PAGE = 183
     
     # Số luồng chạy song song (Tùy cấu hình máy)
     # Máy 8GB RAM -> 3-4 workers
     # Máy 16GB RAM -> 6-8 workers
-    MAX_WORKERS = 6
+    MAX_WORKERS = 12
     
     all_results = []
     
